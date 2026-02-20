@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cocktail Cart App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <div class="hero">
+        <h1> Cocktail Explorer</h1>
+        <p>Discover your favorite drinks</p>
+    </div>
+
+   
+    <div class="search-section">
+        <input type="text" id="searchInput" placeholder="Search drink...">
+        <button onclick="searchDrink()">Search</button>
+    </div>
+
+    <div class="container">
+
+        
+        <div id="drinkContainer" class="drink-container"></div>
+
+       
+        <div class="cart-container">
+            <h2> Cart (<span id="count">0</span>/7)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>SL</th>
+                        <th>Name</th>
+                        <th>Preview</th>
+                    </tr>
+                </thead>
+                <tbody id="cartList"></tbody>
+            </table>
+        </div>
+
+    </div>
+
+   
+    <div id="drinkModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
